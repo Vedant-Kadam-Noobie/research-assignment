@@ -22,3 +22,6 @@ env/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Third-party code (cloned separately)
+vendor/
